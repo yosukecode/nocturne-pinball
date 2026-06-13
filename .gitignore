@@ -1,0 +1,9 @@
+# ローカル専用（絶対パスを含むため共有しない）
+.claude/
+
+# OS / エディタ
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
